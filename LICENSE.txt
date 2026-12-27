@@ -1,0 +1,9 @@
+Lou7ty (لوحتي) — © 2026 Prof. TAIB Oussama
+Interface, textes en darija et illustrations : licence CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr
+
+Cette licence ne couvre PAS les éléments suivants, qui restent à leurs auteurs :
+- Texte coranique (riwaya de Warch) et police : Complexe du Roi Fahd (KFGQPC), via github.com/thetruetruth/quran-data-kfgqpc
+- Mots de Hafs pour la comparaison : github.com/fawazahmed0/quran-api
+- Polices Readex Pro, Rakkas, Amiri Quran : SIL Open Font License 1.1
+Ne pas modifier le texte coranique.
